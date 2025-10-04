@@ -1,15 +1,15 @@
-package org.kalahgame.Main;
+package org.kalahgame;
 
 public class GameThread implements Runnable {
 
-    private final Game game;
+    private final Kalah kalah;
     private boolean running = false;
     private int frames, ticks;
 
     public static final int FPS = 60;
 
-    public GameThread(Game game) {
-        this.game = game;
+    public GameThread(Kalah kalah) {
+        this.kalah = kalah;
     }
 
     @Override
@@ -35,7 +35,7 @@ public class GameThread implements Runnable {
             }
 
             frames++;
-            game.repaint();
+//            game.repaint();
 
             if (System.currentTimeMillis() - lastTimer >= 1000) {
                 lastTimer += 1000;
@@ -54,6 +54,10 @@ public class GameThread implements Runnable {
 
     public void tick() {
 
+    }
+
+    public boolean isRunning() {
+        return running;
     }
 
     public void start() {
