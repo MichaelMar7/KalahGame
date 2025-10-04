@@ -1,7 +1,7 @@
 package org.kalahgame;
 
-import org.kalahgame.Game.KalahGame;
-import org.kalahgame.UI.KalahPanel;
+import org.kalahgame.game.KalahGame;
+import org.kalahgame.ui.KalahPanel;
 
 public class Kalah {
 
@@ -29,5 +29,9 @@ public class Kalah {
 
     public void stop() {
         thread.stop();
+    }
+
+    public static void main(String[] args) {
+        new Kalah().run();
     }
 }

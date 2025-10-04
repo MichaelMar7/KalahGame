@@ -1,6 +1,6 @@
-package org.kalahgame.UI;
+package org.kalahgame.ui;
 
-import org.kalahgame.Game.KalahGame;
+import org.kalahgame.game.KalahGame;
 import org.kalahgame.GameThread;
 
 import javax.swing.*;

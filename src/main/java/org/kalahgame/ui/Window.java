@@ -1,4 +1,4 @@
-package org.kalahgame.UI;
+package org.kalahgame.ui;
 
 import javax.swing.*;
 
