@@ -14,6 +14,10 @@ public class Kalah {
         panel = new KalahPanel();
     }
 
+    public static void main(String[] args) {
+        new Kalah().run();
+    }
+
     public void run() {
         start();
         while (thread.isRunning()) {
@@ -29,9 +33,5 @@ public class Kalah {
 
     public void stop() {
         thread.stop();
-    }
-
-    public static void main(String[] args) {
-        new Kalah().run();
     }
 }
